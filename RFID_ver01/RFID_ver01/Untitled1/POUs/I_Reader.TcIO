@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.16">
+  <Itf Name="I_Reader" Id="{38b942c3-64e8-4944-b8bf-89b167468989}">
+    <Declaration><![CDATA[INTERFACE I_Reader
+]]></Declaration>
+    <Method Name="ClearBuffer" Id="{090ed6f7-2dd9-47ca-b247-18042b158300}">
+      <Declaration><![CDATA[METHOD ClearBuffer
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Connect" Id="{e0811201-fefc-4d17-8384-8d137bda11f3}">
+      <Declaration><![CDATA[METHOD Connect : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Cyclic" Id="{770a8a72-0fe0-4dbd-8766-ea27032b4967}">
+      <Declaration><![CDATA[METHOD Cyclic
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Disconnect" Id="{5ff52d78-488a-44dc-bf03-9dc2188c8360}">
+      <Declaration><![CDATA[METHOD Disconnect : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Property Name="HasNewData" Id="{b7a4e7f5-68ed-468a-99e4-c0503d149a54}">
+      <Declaration><![CDATA[PROPERTY HasNewData : BOOL]]></Declaration>
+      <Get Name="Get" Id="{067465e6-0630-4d6c-bd27-7b29facbffd5}">
+        <Declaration><![CDATA[]]></Declaration>
+      </Get>
+    </Property>
+    <Property Name="IsConnected" Id="{3bd747b6-c365-409d-bc29-fbbf873f8d14}">
+      <Declaration><![CDATA[PROPERTY IsConnected : BOOL]]></Declaration>
+      <Get Name="Get" Id="{c3884bca-e4cb-4162-8ca5-088b449bb7fd}">
+        <Declaration><![CDATA[]]></Declaration>
+      </Get>
+    </Property>
+    <Property Name="TagID" Id="{5d8d40f7-c280-408c-8812-c3cf56f47835}">
+      <Declaration><![CDATA[PROPERTY TagID : STRING(50)]]></Declaration>
+      <Get Name="Get" Id="{2926066d-96a3-4ae9-89f5-445a4a4f5107}">
+        <Declaration><![CDATA[]]></Declaration>
+      </Get>
+    </Property>
+  </Itf>
+</TcPlcObject>
